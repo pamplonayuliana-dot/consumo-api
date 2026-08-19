@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202124;
+  background: #f4f7fb;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 8%;
+  background: #ffffff;
+  border-bottom: 1px solid #d9e1ea;
+}
+
+.materia,
+.titulo-seccion p {
+  margin: 0 0 6px;
+  color: #2b6cb0;
+  font-weight: bold;
+}
+
+h1,
+h2,
+h3,
+p {
+  letter-spacing: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+.menu {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: #202124;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-bottom: 2px solid transparent;
+}
+
+.menu a:hover {
+  border-color: #2b6cb0;
+}
+
+main {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.seccion {
+  padding: 34px 0;
+}
+
+.titulo-seccion {
+  margin-bottom: 18px;
+}
+
+.titulo-seccion h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.grid-fotos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.foto-card,
+.tarjeta {
+  background: #ffffff;
+  border: 1px solid #d9e1ea;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.foto-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+
+.foto-info {
+  padding: 12px;
+}
+
+.foto-info h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.foto-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #5f6368;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+input,
+button {
+  min-height: 42px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input {
+  border: 1px solid #b8c4d1;
+  padding: 0 12px;
+}
+
+button {
+  border: 0;
+  padding: 0 18px;
+  cursor: pointer;
+  color: #ffffff;
+  background: #2b6cb0;
+}
+
+button:hover {
+  background: #225a95;
+}
+
+.mensaje {
+  margin: 8px 0 14px;
+  color: #5f6368;
+}
+
+.resultado {
+  display: grid;
+  gap: 14px;
+}
+
+.tarjeta {
+  padding: 18px;
+}
+
+.clima-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.temperatura {
+  font-size: 44px;
+  font-weight: bold;
+  color: #2b6cb0;
+}
+
+.pokemon-card {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.pokemon-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  background: #edf2f7;
+  border-radius: 8px;
+}
+
+.datos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.dato {
+  padding: 6px 9px;
+  background: #edf2f7;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.pie {
+  text-align: center;
+  padding: 24px;
+  color: #5f6368;
+  background: #ffffff;
+  border-top: 1px solid #d9e1ea;
+}
+
+@media (max-width: 760px) {
+  .encabezado,
+  .clima-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .formulario,
+  .pokemon-card {
+    grid-template-columns: 1fr;
+  }
+
+  .pokemon-card img {
+    width: 100%;
+  }
+}

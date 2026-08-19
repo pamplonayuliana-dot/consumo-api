@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Consumo de APIs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div>
+      <h1>Taller de Consumo de APIs</h1>
+    </div>
+    <nav class="menu">
+      <a href="#galeria">Galeria</a>
+      <a href="#clima">Clima</a>
+      <a href="#pokedex">Pokedex</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="galeria" class="seccion">
+      <div class="titulo-seccion">
+        <p>Ejercicio 1</p>
+        <h2>Galeria de imagenes</h2>
+      </div>
+      <div id="mensajeGaleria" class="mensaje">Cargando fotos...</div>
+      <div id="contenedorFotos" class="grid-fotos"></div>
+    </section>
+
+    <section id="clima" class="seccion">
+      <div class="titulo-seccion">
+        <p>Ejercicio 2</p>
+        <h2>Buscador del clima</h2>
+      </div>
+
+      <form id="formClima" class="formulario">
+        <input id="ciudad" type="text" placeholder="Ciudad, ejemplo: Bogota" autocomplete="off">
+        <button type="submit">Buscar clima</button>
+      </form>
+
+      <div id="mensajeClima" class="mensaje">
+        Escribe una ciudad para consultar la temperatura actual.
+      </div>
+      <div id="resultadoClima" class="resultado"></div>
+    </section>
+
+    <section id="pokedex" class="seccion">
+      <div class="titulo-seccion">
+        <p>Ejercicio 3</p>
+        <h2>Pokedex</h2>
+      </div>
+
+      <form id="formPokemon" class="formulario">
+        <input id="nombrePokemon" type="text" placeholder="Nombre o numero del pokemon" autocomplete="off">
+        <button type="submit">Buscar pokemon</button>
+      </form>
+
+      <div id="mensajePokemon" class="mensaje">
+        Busca un pokemon para ver su tarjeta.
+      </div>
+      <div id="resultadoPokemon" class="resultado"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
